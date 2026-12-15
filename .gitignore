@@ -15,3 +15,12 @@ coverage/
 *.log
 .DS_Store
 .idea/
+
+# Android
+build/
+.gradle/
+local.properties
+*.jks
+*.keystore
+google-services.json
+captures/

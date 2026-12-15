@@ -3,7 +3,7 @@
 Plateforme de dons traceables vers des orphelinats verifies au Cameroun.
 
 ## Structure
-- `frontend/` : application Angular (PWA)
+- `mobile/` : application Android (Kotlin, Jetpack Compose)
 - `backend/` : API NestJS + PostgreSQL
 - `docs/` : cahier des charges et documentation
 
