@@ -1,0 +1,17 @@
+# Orphelove : fichiers ignores par Git
+
+# Dependances et builds
+node_modules/
+dist/
+.angular/
+coverage/
+
+# SECRETS : ne jamais envoyer sur Git
+.env
+.env.*
+!.env.example
+
+# Divers
+*.log
+.DS_Store
+.idea/
